@@ -5,9 +5,9 @@ class PointsForPlace:
         points = 0
 
         if place > 100:
-            print("Баллы начисляются только первым 100 участникам")
+            print('Баллы начисляются только первым 100 участникам')
         elif place < 1:
-            print("Спортсмен не может занять нулевое или отрицательное место")
+            print('Спортсмен не может занять нулевое или отрицательное место')
         else:
             points = 101 - place
 
@@ -21,7 +21,7 @@ class PointsForMeters:
         points = 0
 
         if meters < 0:
-            print("Количество метров не может быть отрицательным")
+            print('Количество метров не может быть отрицательным')
         else:
             points = meters * 0.5
 
@@ -35,7 +35,6 @@ class TotalPoints(PointsForPlace, PointsForMeters):
             self.get_points_for_place(place)
             + self.get_points_for_meters(meters)
         )
-
         return total
 
 
